@@ -288,7 +288,7 @@ def build():
     ty = 418
     c.rect(24, ty, 976, 30, GOLD)
     c.text(36, ty + 7,
-           "ALSO: GAZA FORCE TO DEPLOY 500 TROOPS WITHIN 60 DAYS, "
+           "ALSO: GAZA FORCE TO DEPLOY UP TO 500 TROOPS IN 60 DAYS, "
            "STARTING IN RAFAH", 2, INK)
 
     # Story grid: two columns, three rows.
@@ -303,10 +303,10 @@ def build():
         (NAVY, "NEW DELHI",
          "INDIA PASSES WOMEN'S QUOTA AND SEAT EXPANSION",
          "RAJYA SABHA VOTES 177-65 FOR 33% OF SEATS FOR WOMEN AND A LOK "
-         "SABHA RISE FROM 543 TO 850. STATES MUST STILL RATIFY IT.",
+         "SABHA CAP RISE FROM 550 TO 850. STATES MUST STILL RATIFY IT.",
          draw_parliament),
         (TEAL, "GENEVA - CLIMATE",
-         "STRONGEST EL NINO ON RECORD TO PEAK IN DECEMBER",
+         "STRONGEST EL NINO ON RECORD TO PEAK IN DEC-JAN",
          "THE UN WARNS PACIFIC SEAS ARE FORECAST 3.7C ABOVE NORMAL AND "
          "THE EVENT WILL RUN INTO 2027, MAKING NEXT YEAR EVEN WARMER.",
          draw_sun_waves),
